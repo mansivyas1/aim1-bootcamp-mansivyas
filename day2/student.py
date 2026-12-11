@@ -89,8 +89,8 @@ class Teacher(Person):
         print("subject:", self.subject)
 
 
-su1 = Stud("mansi", 50)
-te1 = Teacher("yash", "python")
+su1 = Stud("avni", 50)
+te1 = Teacher("parth", "python")
 
 print("student details")
 su1.display_Stud()
